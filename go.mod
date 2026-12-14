@@ -1,3 +1,3 @@
-module Go-Essentials
+module investment-calculator
 
 go 1.27
