@@ -25,6 +25,13 @@ func main() {
 		fmt.Scan(&depositAmount)
 		accountBalance += depositAmount
 		fmt.Println("Balance updated! New amount: ", accountBalance)
+	} else if choice == 3 {
+		fmt.Print("Withdrawal amount: ")
+
+		var withdrawalAmount float64
+		fmt.Scan(&withdrawalAmount)
+		withdrawalAmount += withdrawalAmount
+		fmt.Println("Balance updated! New amount: ", withdrawalAmount)
 	}
 
 	fmt.Println("Your choice: ", choice)
