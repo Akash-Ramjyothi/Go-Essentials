@@ -23,6 +23,12 @@ func main() {
 
 		var depositAmount float64
 		fmt.Scan(&depositAmount)
+
+		if depositAmount <= 0 {
+			fmt.Println("Invalid amount. Must be greater than 0")
+			return
+		}
+
 		accountBalance += depositAmount
 		fmt.Println("Balance updated! New amount: ", accountBalance)
 	} else if choice == 3 {
@@ -30,6 +36,17 @@ func main() {
 
 		var withdrawalAmount float64
 		fmt.Scan(&withdrawalAmount)
+
+		if withdrawalAmount <= 0 {
+			fmt.Println("Invalid amount. Must be greater than 0 .")
+			return
+		}
+
+		if withdrawalAmount > accountBalance {
+			fmt.Println("Invalid amount. You can't withdraw more than you have.")
+			return
+		}
+
 		withdrawalAmount += withdrawalAmount
 		fmt.Println("Balance updated! New amount: ", withdrawalAmount)
 	} else {
