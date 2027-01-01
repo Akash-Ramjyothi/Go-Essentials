@@ -32,7 +32,7 @@ func main() {
 		fmt.Scan(&withdrawalAmount)
 		withdrawalAmount += withdrawalAmount
 		fmt.Println("Balance updated! New amount: ", withdrawalAmount)
+	} else {
+		fmt.Println("Goodbye!")
 	}
-
-	fmt.Println("Your choice: ", choice)
 }
